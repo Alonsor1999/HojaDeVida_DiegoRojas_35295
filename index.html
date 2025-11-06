@@ -9,239 +9,209 @@
 	<script src="java.ts" type="module"></script>
 </head>
 <body>
-	<div class="container">
-		<!-- Sidebar -->
-		<aside class="sidebar">
-			<div class="profile-section">
-				<div class="profile-img-container">
-					<img src="img/diego.jpg" alt="Diego Rojas" class="profile-img">
+	<div class="contenedor">
+		<!-- barra lateral -->
+		<aside class="barra-lateral">
+			<div class="seccion-perfil">
+				<div class="contenedor-foto-perfil">
+					<img src="img/diego.jpg" alt="Diego Rojas" class="foto-perfil">
 				</div>
-				<h1 class="profile-name">Diego Rojas</h1>
-				<p class="profile-title">Desarrollador Web Full Stack</p>
+				<h1 class="nombre-perfil">Diego Rojas</h1>
+				<p class="titulo-perfil">Desarrollador de Software</p>
 			</div>
 
-			<div class="contact-info">
+			<div class="info-contacto">
 				<h3><i class="fas fa-address-card"></i> Información de Contacto</h3>
-				<div class="contact-item">
+				<div class="item-contacto">
 					<i class="fas fa-envelope"></i>
-					<span>diego.rojas@email.com</span>
+					<span>rojasaviladiegoivan@gmail.com</span>
 				</div>
-				<div class="contact-item">
+				<div class="item-contacto">
 					<i class="fas fa-phone"></i>
-					<span>+57 300 123 4567</span>
+					<span>+57 313 664 8734</span>
 				</div>
-				<div class="contact-item">
+				<div class="item-contacto">
 					<i class="fas fa-map-marker-alt"></i>
-					<span>Bogotá, Colombia</span>
+					<span>Manizales, Caldas, Colombia</span>
 				</div>
-				<div class="contact-item">
+				<div class="item-contacto">
 					<i class="fab fa-linkedin"></i>
-					<span>linkedin.com/in/diegorojas</span>
-				</div>
-				<div class="contact-item">
-					<i class="fab fa-github"></i>
-					<span>github.com/diegorojas</span>
+					<a href="https://linkedin.com/in/diego-rojas-577f14351" target="_blank">linkedin.com/in/diego-rojas</a>
 				</div>
 			</div>
 
-			<div class="skills-sidebar">
+			<div class="habilidades-barra">
 				<h3><i class="fas fa-code"></i> Habilidades Técnicas</h3>
-				<div class="skill-item">
+				<div class="item-habilidad">
+					<span>Angular</span>
+					<div class="barra-habilidad">
+						<div class="progreso-habilidad" style="width: 85%"></div>
+					</div>
+				</div>
+				<div class="item-habilidad">
+					<span>Python</span>
+					<div class="barra-habilidad">
+						<div class="progreso-habilidad" style="width: 95%"></div>
+					</div>
+				</div>
+				<div class="item-habilidad">
+					<span>PostgreSQL</span>
+					<div class="barra-habilidad">
+						<div class="progreso-habilidad" style="width: 88%"></div>
+					</div>
+				</div>
+				<div class="item-habilidad">
+					<span>SQL Server</span>
+					<div class="barra-habilidad">
+						<div class="progreso-habilidad" style="width: 85%"></div>
+					</div>
+				</div>
+				<div class="item-habilidad">
+					<span>APIs REST</span>
+					<div class="barra-habilidad">
+						<div class="progreso-habilidad" style="width: 90%"></div>
+					</div>
+				</div>
+				<div class="item-habilidad">
+					<span>Automatizaciones RPA</span>
+					<div class="barra-habilidad">
+						<div class="progreso-habilidad" style="width: 92%"></div>
+					</div>
+				</div>
+				<div class="item-habilidad">
 					<span>HTML/CSS</span>
-					<div class="skill-bar">
-						<div class="skill-progress" style="width: 95%"></div>
+					<div class="barra-habilidad">
+						<div class="progreso-habilidad" style="width: 90%"></div>
 					</div>
 				</div>
-				<div class="skill-item">
+				<div class="item-habilidad">
 					<span>JavaScript/TypeScript</span>
-					<div class="skill-bar">
-						<div class="skill-progress" style="width: 90%"></div>
-					</div>
-				</div>
-				<div class="skill-item">
-					<span>React</span>
-					<div class="skill-bar">
-						<div class="skill-progress" style="width: 85%"></div>
-					</div>
-				</div>
-				<div class="skill-item">
-					<span>Node.js</span>
-					<div class="skill-bar">
-						<div class="skill-progress" style="width: 80%"></div>
-					</div>
-				</div>
-				<div class="skill-item">
-					<span>Git/GitHub</span>
-					<div class="skill-bar">
-						<div class="skill-progress" style="width: 88%"></div>
+					<div class="barra-habilidad">
+						<div class="progreso-habilidad" style="width: 85%"></div>
 					</div>
 				</div>
 			</div>
 
-			<div class="languages">
+			<div class="idiomas">
 				<h3><i class="fas fa-language"></i> Idiomas</h3>
-				<div class="language-item">
+				<div class="item-idioma">
 					<span>Español</span>
-					<span class="level">Nativo</span>
+					<span class="nivel">Nativo</span>
 				</div>
-				<div class="language-item">
+				<div class="item-idioma">
 					<span>Inglés</span>
-					<span class="level">Intermedio</span>
+					<span class="nivel">Intermedio</span>
 				</div>
 			</div>
 		</aside>
 
-		<!-- Main Content -->
-		<main class="main-content">
-			<section class="section" id="perfil">
-				<h2 class="section-title">
+		<!-- contenido principal -->
+		<main class="contenido-principal">
+			<section class="seccion" id="perfil">
+				<h2 class="titulo-seccion">
 					<i class="fas fa-user"></i> Perfil Profesional
 				</h2>
-				<p class="section-text">
-					Desarrollador web full stack apasionado por crear experiencias digitales excepcionales. 
-					Con más de 2 años de experiencia en el desarrollo de aplicaciones web modernas, responsivas 
-					y escalables. Especializado en tecnologías frontend y backend, con un fuerte enfoque en 
-					la calidad del código y las mejores prácticas de desarrollo.
+				<p class="texto-seccion">
+					Desarrollador de software con experiencia en desarrollo frontend y backend. 
+					Apasionado por crear soluciones tecnológicas innovadoras y funcionales. 
+					Especializado en Angular, Python y desarrollo web moderno, con enfoque en 
+					la calidad del código y las mejores prácticas de programación.
 				</p>
 			</section>
 
-			<section class="section" id="experiencia">
-				<h2 class="section-title">
+			<section class="seccion" id="experiencia">
+				<h2 class="titulo-seccion">
 					<i class="fas fa-briefcase"></i> Experiencia Laboral
 				</h2>
-				<div class="timeline">
-					<div class="timeline-item">
-						<div class="timeline-marker"></div>
-						<div class="timeline-content">
-							<div class="timeline-period">2023 - Presente</div>
-							<h3 class="timeline-title">Desarrollador Web Full Stack</h3>
-							<p class="timeline-company">Tech Solutions Inc.</p>
-							<ul class="timeline-description">
-								<li>Desarrollo de aplicaciones web responsivas utilizando React y TypeScript</li>
-								<li>Implementación de APIs RESTful con Node.js y Express</li>
-								<li>Optimización de rendimiento web, logrando mejoras del 40%</li>
-								<li>Colaboración en equipo usando metodologías ágiles (Scrum)</li>
-							</ul>
-						</div>
-					</div>
-					<div class="timeline-item">
-						<div class="timeline-marker"></div>
-						<div class="timeline-content">
-							<div class="timeline-period">2022 - 2023</div>
-							<h3 class="timeline-title">Desarrollador Frontend</h3>
-							<p class="timeline-company">Digital Agency XYZ</p>
-							<ul class="timeline-description">
-								<li>Creación de interfaces de usuario modernas y accesibles</li>
-								<li>Integración con APIs y servicios de terceros</li>
-								<li>Mantenimiento y mejora de sitios web existentes</li>
-								<li>Trabajo con sistemas de control de versiones (Git)</li>
+				<div class="linea-tiempo">
+					<div class="item-tiempo">
+						<div class="marcador-tiempo"></div>
+						<div class="contenido-tiempo">
+							<div class="periodo-tiempo">Ene 2025 - Actualidad</div>
+							<h3 class="titulo-tiempo">Desarrollador de Software</h3>
+							<p class="empresa-tiempo">Alsedi Solution</p>
+							<ul class="descripcion-tiempo">
+								<li>Desarrollo de aplicaciones web con Angular y TypeScript</li>
+								<li>Implementación de soluciones con Python</li>
+								<li>Trabajo en modalidad remota desde Manizales, Caldas</li>
+								<li>Colaboración en proyectos de chatbots impulsados por IA</li>
 							</ul>
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<section class="section" id="educacion">
-				<h2 class="section-title">
+			<section class="seccion" id="educacion">
+				<h2 class="titulo-seccion">
 					<i class="fas fa-graduation-cap"></i> Educación
 				</h2>
-				<div class="education-grid">
-					<div class="education-item">
-						<div class="education-icon">
+				<div class="cuadricula-estudios">
+					<div class="item-estudio">
+						<div class="icono-estudio">
 							<i class="fas fa-university"></i>
 						</div>
-						<div class="education-info">
-							<h3>Ingeniería de Sistemas</h3>
-							<p class="education-institution">Universidad Nacional de Colombia</p>
-							<p class="education-period">2018 - 2023</p>
-						</div>
-					</div>
-					<div class="education-item">
-						<div class="education-icon">
-							<i class="fas fa-certificate"></i>
-						</div>
-						<div class="education-info">
-							<h3>Desarrollo Web Full Stack</h3>
-							<p class="education-institution">Platzi</p>
-							<p class="education-period">2021</p>
-						</div>
-					</div>
-					<div class="education-item">
-						<div class="education-icon">
-							<i class="fas fa-certificate"></i>
-						</div>
-						<div class="education-info">
-							<h3>JavaScript Avanzado</h3>
-							<p class="education-institution">Udemy</p>
-							<p class="education-period">2022</p>
+						<div class="info-estudio">
+							<h3>Ingeniería en Informática</h3>
+							<p class="institucion-estudio">Universidad de Caldas</p>
+							<p class="periodo-estudio">Ene 2024 - Ene 2029</p>
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<section class="section" id="proyectos">
-				<h2 class="section-title">
+			<section class="seccion" id="proyectos">
+				<h2 class="titulo-seccion">
 					<i class="fas fa-project-diagram"></i> Proyectos Destacados
 				</h2>
-				<div class="projects-grid">
-					<div class="project-card">
-						<h3>E-Commerce Platform</h3>
-						<p>Plataforma de comercio electrónico completa con carrito de compras, pasarela de pagos y panel administrativo.</p>
-						<div class="project-tags">
-							<span class="tag">React</span>
-							<span class="tag">Node.js</span>
-							<span class="tag">MongoDB</span>
+				<div class="cuadricula-proyectos">
+					<div class="tarjeta-proyecto">
+						<h3><i class="fas fa-robot"></i> Alsedi Bot - Chatbot con IA</h3>
+						<p>Plataforma de chatbot inteligente impulsado por IA para WhatsApp. Sistema completo de automatización conversacional con procesamiento de lenguaje natural.</p>
+						<div class="etiquetas-proyecto">
+							<span class="etiqueta">Python</span>
+							<span class="etiqueta">IA</span>
+							<span class="etiqueta">WhatsApp API</span>
+							<span class="etiqueta">Angular</span>
+						</div>
+						<a href="https://alsedi-bot.axientechconsulting.com/auth/login" target="_blank" class="enlace-proyecto">
+							<i class="fas fa-external-link-alt"></i> Ver Proyecto
+						</a>
+					</div>
+					<div class="tarjeta-proyecto">
+						<h3><i class="fas fa-cogs"></i> Automatización con ElectroNeek</h3>
+						<p>Desarrollo de automatizaciones de procesos empresariales (RPA) utilizando ElectroNeek para optimizar flujos de trabajo.</p>
+						<div class="etiquetas-proyecto">
+							<span class="etiqueta">ElectroNeek</span>
+							<span class="etiqueta">RPA</span>
+							<span class="etiqueta">Automatización</span>
 						</div>
 					</div>
-					<div class="project-card">
-						<h3>Task Management App</h3>
-						<p>Aplicación de gestión de tareas con funcionalidades de colaboración en tiempo real.</p>
-						<div class="project-tags">
-							<span class="tag">TypeScript</span>
-							<span class="tag">Socket.io</span>
-							<span class="tag">PostgreSQL</span>
+					<div class="tarjeta-proyecto">
+						<h3><i class="fas fa-project-diagram"></i> SAP BPA (Business Process Automation)</h3>
+						<p>Desarrollo de automatizaciones inteligentes de procesos de negocio con SAP Build Process Automation para optimizar workflows empresariales.</p>
+						<div class="etiquetas-proyecto">
+							<span class="etiqueta">SAP BPA</span>
+							<span class="etiqueta">Automatización</span>
+							<span class="etiqueta">Workflows</span>
+							<span class="etiqueta">RPA</span>
 						</div>
 					</div>
-					<div class="project-card">
-						<h3>Portfolio Website</h3>
-						<p>Sitio web portfolio responsivo con animaciones y diseño moderno.</p>
-						<div class="project-tags">
-							<span class="tag">HTML</span>
-							<span class="tag">CSS</span>
-							<span class="tag">JavaScript</span>
+					<div class="tarjeta-proyecto">
+						<h3><i class="fas fa-robot"></i> Automation Anywhere</h3>
+						<p>Implementación de bots y automatizaciones RPA con Automation Anywhere para procesos empresariales repetitivos y optimización de tareas.</p>
+						<div class="etiquetas-proyecto">
+							<span class="etiqueta">Automation Anywhere</span>
+							<span class="etiqueta">RPA</span>
+							<span class="etiqueta">Bots</span>
+							<span class="etiqueta">Automatización</span>
 						</div>
 					</div>
 				</div>
-			</section>
-
-			<section class="section" id="contacto">
-				<h2 class="section-title">
-					<i class="fas fa-envelope"></i> Contáctame
-				</h2>
-				<p class="section-text">¿Tienes un proyecto en mente? ¡Hablemos!</p>
-				<form id="formContacto" class="contact-form">
-					<div class="form-group">
-						<input type="text" id="nombre" placeholder="Tu nombre completo" required>
-					</div>
-					<div class="form-group">
-						<input type="email" id="correo" placeholder="Tu correo electrónico" required>
-					</div>
-					<div class="form-group">
-						<input type="text" id="asunto" placeholder="Asunto" required>
-					</div>
-					<div class="form-group">
-						<textarea id="mensajeContacto" placeholder="Tu mensaje" rows="5" required></textarea>
-					</div>
-					<button type="submit" class="submit-btn">
-						<i class="fas fa-paper-plane"></i> Enviar Mensaje
-					</button>
-					<p id="mensajeForm" class="form-message"></p>
-				</form>
 			</section>
 		</main>
 	</div>
 
-	<footer class="footer">
+	<footer class="pie-pagina">
 		<p>&copy; 2025 Diego Rojas. Todos los derechos reservados.</p>
 	</footer>
 </body>
